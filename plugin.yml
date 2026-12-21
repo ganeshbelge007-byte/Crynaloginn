@@ -1,0 +1,42 @@
+name: CyrnaLogin
+version: 1.0.0
+main: dev.cyrna.login.CyrnaLogin
+api-version: '26.3'
+author: Cyrna
+description: Secure premium authentication for Paper servers.
+commands:
+  register:
+    description: Register an account
+    usage: /register <password> <confirmPassword>
+  login:
+    description: Authenticate your account
+    usage: /login <password>
+  changepassword:
+    description: Change your password
+    usage: /changepassword <old> <new>
+  logout:
+    description: End your authenticated session
+  unregister:
+    description: Remove your account
+  cyln:
+    description: CyrnaLogin administration
+    usage: /cyln <login|logout|unregister|info|reload|lock|unlock|sessions> <player>
+permissions:
+  cyrnalogin.admin:
+    default: op
+  cyrnalogin.admin.login:
+    default: op
+  cyrnalogin.admin.logout:
+    default: op
+  cyrnalogin.admin.unregister:
+    default: op
+  cyrnalogin.admin.info:
+    default: op
+  cyrnalogin.admin.reload:
+    default: op
+  cyrnalogin.admin.lock:
+    default: op
+  cyrnalogin.admin.unlock:
+    default: op
+  cyrnalogin.admin.sessions:
+    default: op

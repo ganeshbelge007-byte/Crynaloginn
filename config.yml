@@ -1,0 +1,19 @@
+settings:
+  login-timeout-seconds: 60
+  max-login-attempts: 5
+  lockout-seconds: 300
+  session-duration-minutes: 30
+  min-password-length: 8
+  max-password-length: 72
+  block-movement: true
+  block-inventory: true
+  block-chat: true
+  block-damage: true
+  block-commands: true
+  allowed-commands: [login, register, l, reg]
+  spawn:
+    enabled: false
+    world: world
+    x: 0.5
+    y: 80.0
+    z: 0.5

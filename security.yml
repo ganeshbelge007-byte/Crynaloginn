@@ -1,0 +1,5 @@
+security:
+  bcrypt-cost: 12
+  alert-admins: true
+  remember-session: false
+  ip-risk-alert: true
